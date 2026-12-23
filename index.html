@@ -11,6 +11,7 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="editorial.css" />
+  <link rel="stylesheet" href="home.css" />
   <link rel="canonical" href="https://inzovuafrica.com/" />
 </head>
 <body>
@@ -59,266 +60,78 @@
   </header>
 
   <!-- HERO -->
-<main id="contenu">
-<section class="hero hero-editorial">
-  <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="logo-inzovu-dark.png"><source src="hero.mp4" type="video/mp4" /></video>
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <span class="eyebrow">Abidjan · Solutions digitales pour les organisations</span>
-      <h1>Vos métiers.<br><span class="accent">Des outils</span><br>à leur mesure.</h1>
-      <p>Finance, paie, comptabilité ou sur mesure : des outils clairs, utiles au quotidien.</p>
-      <div class="btn-row"><a href="contact.html" class="btn btn--accent">Parlons de votre besoin <span aria-hidden="true">↗</span></a><a href="produits.html" class="btn btn--ghost">Explorer nos solutions</a></div>
-      <div class="hero-note"><span aria-hidden="true">●</span> Une équipe à Abidjan. Un accompagnement du cadrage au support.</div>
-    </div>
-    <aside class="solution-panel" aria-label="Nos solutions">
-      <div class="solution-panel-head"><span class="eyebrow">Votre point de départ</span><p>Quel processus souhaitez-vous simplifier ?</p></div>
-      <a class="solution-link" href="produits.html#sigefip"><span class="solution-index" aria-hidden="true">01</span><div><strong>SIGEFIP</strong><span>Piloter les finances de vos projets</span></div><span aria-hidden="true">↗</span></a>
-      <a class="solution-link" href="produits.html#imirimo"><span class="solution-index" aria-hidden="true">02</span><div><strong>IMIRIMO</strong><span>Organiser la paie et les ressources humaines</span></div><span aria-hidden="true">↗</span></a>
-      <a class="solution-link" href="produits.html#imaripro"><span class="solution-index" aria-hidden="true">03</span><div><strong>IMARIPRO</strong><span>Structurer votre comptabilité et votre trésorerie</span></div><span aria-hidden="true">↗</span></a>
-      <a class="solution-custom" href="contact.html?sujet=D%C3%A9veloppement%20sur%20mesure">Un besoin spécifique ? Construisons votre application. <span aria-hidden="true">→</span></a>
-    </aside>
-  </div>
-  <div class="hero-bottom container"><span>Logiciels métiers</span><span>Applications sur mesure</span><span>Cloud & Data</span></div>
-</section>
-<!-- PARTNERS -->
-  <section class="section--tight">
-    <div class="container">
-      <p class="center" style="font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey-500);margin-bottom:34px;">Ils nous font confiance</p>
-      <div class="client-marquee reveal" aria-label="Nos clients">
-        <div class="client-track">
-          <img class="client-logo" src="clients/pddivs.png" alt="PDDIVS" />
-          <img class="client-logo" src="clients/pagds.png" alt="PAGDS" />
-          <img class="client-logo" src="clients/pasea.png" alt="PASEA" />
-          <img class="client-logo" src="clients/wuri.png" alt="WURI" />
-          <img class="client-logo" src="clients/omegaphi.png" alt="Omega Phi RH Group" />
-          <img class="client-logo" src="clients/pddivs.png" alt="PDDIVS" />
-          <img class="client-logo" src="clients/pagds.png" alt="PAGDS" />
-          <img class="client-logo" src="clients/pasea.png" alt="PASEA" />
-          <img class="client-logo" src="clients/wuri.png" alt="WURI" />
-          <img class="client-logo" src="clients/omegaphi.png" alt="Omega Phi RH Group" />
-        </div>
-      </div>
+<main id="contenu" class="ap">
+  <section class="ap-hero">
+    <p class="ap-eyebrow">Inzovu Africa · Abidjan</p>
+    <h1>Vos métiers.<br>Des outils à leur mesure.</h1>
+    <p class="ap-lead">Finance de projets, paie, comptabilité ou application sur mesure.</p>
+    <div class="ap-actions">
+      <a href="contact.html?sujet=Demande%20de%20d%C3%A9mo" class="ap-btn">Demander une démo</a>
+      <a href="#produits" class="ap-link">Découvrir les produits <span aria-hidden="true">›</span></a>
     </div>
   </section>
 
-
-  <!-- SERVICES -->
-  <section class="section section--grey" id="services">
-    <div class="container">
-      <div class="section-head center reveal">
-        <span class="eyebrow">Nos services</span>
-        <h2>Des solutions concrètes pour vos enjeux métiers</h2>
-        <p>Connecter vos outils, fiabiliser vos données, simplifier vos opérations : nous partons de votre quotidien pour concevoir la bonne solution.</p>
-      </div>
-      <div class="grid grid-3">
-        <article class="card reveal">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
-          <h3>Développement sur mesure</h3>
-          <p>Applications web et mobiles conçues exactement selon vos besoins, robustes, évolutives et maintenables dans le temps.</p>
-          <a href="services.html" class="more">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div>
-          <h3>Intégration de systèmes</h3>
-          <p>Connexion fluide de vos outils : ERP, CRM, APIs et Mobile Money (MTN, Orange Money, Wave) pour un système d'information unifié.</p>
-          <a href="services.html" class="more">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/></svg></div>
-          <h3>Conseil & transformation</h3>
-          <p>Audit, feuille de route et stratégie digitale pour franchir une étape décisive dans la modernisation de votre entreprise.</p>
-          <a href="services.html" class="more">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
-          <h3>Expérience utilisateur (UX)</h3>
-          <p>Design digital centré sur l'utilisateur : interfaces claires, esthétiques et efficaces qui maximisent l'adoption.</p>
-          <a href="services.html" class="more">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h3>Sécurité & conformité</h3>
-          <p>Protection des données et sécurité applicative, conformes à la loi ivoirienne n°2013-450 (ARTCI) et aux standards internationaux.</p>
-          <a href="services.html" class="more">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-          <h3>Fournitures informatiques</h3>
-          <p>Votre partenaire B2B : ordinateurs, serveurs, équipements réseaux et accessoires des marques leaders, avec un SAV réactif.</p>
-          <a href="services.html" class="more">En savoir plus <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </article>
-      </div>
+  <!-- PRODUITS -->
+  <section class="ap-product ap-product--light" id="produits">
+    <div class="ap-product-text">
+      <p class="ap-eyebrow">SIGEFIP</p>
+      <h2>Le cycle financier de vos projets, du budget au décaissement.</h2>
+      <p class="ap-sub">Budget, ordres de paiement, marchés, missions : une traçabilité complète, conçue pour les programmes financés par des bailleurs.</p>
+      <a href="produits.html#sigefip" class="ap-link">En savoir plus <span aria-hidden="true">›</span></a>
     </div>
+    <figure class="ap-shot"><img src="sigefip-dashboard.jpg" width="1600" height="814" alt="Écran SIGEFIP : bordereaux de transmission au Contrôle Financier (données de démonstration)" loading="lazy" /></figure>
   </section>
 
-  <!-- ABOUT / VALUE -->
-  <section class="section">
-    <div class="container split">
-      <div class="reveal">
-        <span class="eyebrow">Transformation digitale</span>
-        <h2>Gagnez en performance et en productivité</h2>
-        <p class="lead" style="margin:18px 0;">Re-saisies, données obsolètes, processus contraints… La traçabilité de vos opérations devient un enjeu majeur vis-à-vis de l'État, de vos clients et de vos prestataires.</p>
-        <p>Vous avez besoin de faire évoluer vos logiciels d'entreprise, mais ni le temps ni l'expérience pour mener ces projets. C'est là qu'Inzovu intervient.</p>
-        <ul class="feature-list">
-          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Élimination des doubles saisies</b> et des erreurs de données.</span></li>
-          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Traçabilité complète</b> de toutes vos opérations.</span></li>
-          <li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span><span><b>Accompagnement de bout en bout</b>, du cadrage à la maintenance.</span></li>
-        </ul>
-        <div class="btn-row" style="margin-top:30px;">
-          <a href="a-propos.html" class="btn btn--primary">Plus à propos de nous</a>
-        </div>
-      </div>
-      <figure class="split-media app-frame reveal" style="margin:0;background:#fff;">
-        <img src="sigefip-dashboard.jpg" width="1600" height="814" loading="lazy" style="height:auto;object-fit:contain;" alt="Écran SIGEFIP : bordereaux de transmission au Contrôle Financier, avec suivi du budget approuvé, dépensé et décaissé (compte de démonstration)" />
-        <figcaption class="form-notice" style="padding:12px 16px;margin:0;border-top:1px solid #e0ded5;">SIGEFIP — circuit de validation des ordres de paiement, du budget au décaissement (données de démonstration).</figcaption>
-      </figure>
+  <section class="ap-product ap-product--dark ap-product--text">
+    <div class="ap-product-text">
+      <p class="ap-eyebrow">IMIRIMO</p>
+      <h2>La paie et les ressources humaines, sans ressaisie.</h2>
+      <p class="ap-sub">Bulletins, déclarations sociales et fiscales, carrières et congés, dans une plateforme unique et conforme.</p>
+      <a href="produits.html#imirimo" class="ap-link">En savoir plus <span aria-hidden="true">›</span></a>
     </div>
+    
   </section>
 
-  <!-- PRODUCTS -->
-  <section class="section section--grey" id="produits">
-    <div class="container">
-      <div class="section-head center reveal">
-        <span class="eyebrow">Nos produits</span>
-        <h2>Trois produits. Trois besoins essentiels.</h2>
-        <p>Choisissez votre point de départ : le suivi financier des projets, la gestion de la paie ou la comptabilité de votre organisation.</p>
-      </div>
-      <div class="grid grid-3">
-        <article class="product reveal" style="grid-template-columns:1fr;">
-          <div class="badge">SIGEFIP</div>
-          <div>
-            <h3>SIGEFIP <span class="tag">Finance projets</span></h3>
-            <p class="sub">Gestion financière des projets de développement</p>
-            <p>Système intégré pour piloter le cycle financier complet des projets de développement, du budget au décaissement.</p>
-            <a href="produits.html#sigefip" class="more">Découvrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </article>
-        <article class="product reveal" style="grid-template-columns:1fr;">
-          <div class="badge">IMIRIMO</div>
-          <div>
-            <h3>IMIRIMO <span class="tag">Paie & RH</span></h3>
-            <p class="sub">Gestion de la paie et des ressources humaines</p>
-            <p>Automatisez la paie, le suivi des carrières et l'administration du personnel dans une plateforme unique et conforme.</p>
-            <a href="produits.html#imirimo" class="more">Découvrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </article>
-        <article class="product reveal" style="grid-template-columns:1fr;">
-          <div class="badge">IMARIPRO</div>
-          <div>
-            <h3>IMARIPRO <span class="tag">Compta</span></h3>
-            <p class="sub">Gestion financière et comptable des entreprises</p>
-            <p>Comptabilité, facturation, immobilisations et <strong>liasse fiscale DSF</strong> prête à déposer, conforme SYSCOHADA révisé et SYCEBNL.</p>
-            <a href="produits.html#imaripro" class="more">Découvrir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-          </div>
-        </article>
-      </div>
-      <p class="reveal" style="text-align:center;margin-top:34px;">
-        <a href="contact.html?sujet=Demande%20de%20d%C3%A9mo" class="btn btn--accent">Parler de votre projet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </p>
+  <section class="ap-product ap-product--light ap-product--text">
+    <div class="ap-product-text">
+      <p class="ap-eyebrow">IMARIPRO</p>
+      <h2>Une comptabilité qui va jusqu’à la liasse fiscale.</h2>
+      <p class="ap-sub">SYSCOHADA révisé et SYCEBNL, lettrage automatique, rapprochement bancaire, et la DSF Côte d’Ivoire prête à déposer.</p>
+      <a href="produits.html#imaripro" class="ap-link">En savoir plus <span aria-hidden="true">›</span></a>
     </div>
+    
   </section>
 
-  <!-- PROCESS -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head center reveal">
-        <span class="eyebrow">Solutions personnalisées</span>
-        <h2>Notre méthode pour des applications sur mesure</h2>
-        <p>Quatre étapes, un seul interlocuteur, de l'idée à la mise en production.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal">
-          <div class="num">1</div>
-          <div><h3>Analyse des besoins & conception</h3><p>Rencontres avec les parties prenantes, analyse des processus existants, définition du cahier des charges et conception de l'architecture (wireframes, prototypes).</p></div>
-        </div>
-        <div class="step reveal">
-          <div class="num">2</div>
-          <div><h3>Développement & implémentation</h3><p>Choix des technologies, développement des modules, intégration d'API tierces et mise en place des environnements, dans le respect des bonnes pratiques de code et de sécurité.</p></div>
-        </div>
-        <div class="step reveal">
-          <div class="num">3</div>
-          <div><h3>Tests & validation</h3><p>Tests unitaires, d'intégration, de performance et de sécurité, recette utilisateur, correction des bugs et optimisation.</p></div>
-        </div>
-        <div class="step reveal">
-          <div class="num">4</div>
-          <div><h3>Déploiement & maintenance</h3><p>Mise en production cloud, formation des utilisateurs, documentation, monitoring et évolutions continues (sécurité, compatibilité, nouvelles fonctionnalités).</p></div>
-        </div>
-      </div>
-    </div>
+  <!-- SUR MESURE -->
+  <section class="ap-custom">
+    <p class="ap-eyebrow">Sur mesure</p>
+    <h2>Quand aucun logiciel ne correspond, nous construisons le vôtre.</h2>
+    <p class="ap-sub">Applications web et mobiles, intégration de vos ERP et du Mobile Money, cloud, data. Un atelier de cadrage, puis un chiffrage juste.</p>
+    <a href="services.html" class="ap-link ap-link--light">Nos services <span aria-hidden="true">›</span></a>
   </section>
 
-  <!-- STATS -->
-  <section class="section section--dark">
-    <div class="container">
-      <div class="section-head center reveal" style="margin-bottom:50px;">
-        <span class="eyebrow">Repères</span>
-        <h2>Votre partenaire de confiance</h2>
-        <p>Des repères vérifiables plutôt que des promesses : ce sur quoi vous pouvez compter.</p>
-      </div>
-      <div class="stats reveal">
-        <div class="stat"><div class="num"><span data-count="3" data-suffix="">0</span></div><div class="label">Logiciels métiers : finances de projets, paie & RH, comptabilité</div></div>
-        <div class="stat"><div class="num"><span data-count="4" data-suffix="">0</span></div><div class="label">Programmes financés par des bailleurs équipés (PDDIVS, PAGDS, PASEA, WURI)</div></div>
-        <div class="stat"><div class="num"><span data-count="2" data-suffix="">0</span></div><div class="label">Référentiels comptables couverts : SYSCOHADA révisé et SYCEBNL</div></div>
-        <div class="stat"><div class="num"><span data-count="24" data-suffix="h">0</span></div><div class="label">Délai de première réponse (jours ouvrés) à toute demande</div></div>
-      </div>
+  <!-- PREUVES -->
+  <section class="ap-proof">
+    <p class="ap-eyebrow">Ils nous font confiance</p>
+    <div class="ap-logos" aria-label="Nos clients">
+      <img src="clients/pddivs.png" alt="PDDIVS" /><img src="clients/pagds.png" alt="PAGDS" /><img src="clients/pasea.png" alt="PASEA" /><img src="clients/wuri.png" alt="WURI" /><img src="clients/omegaphi.png" alt="Omega Phi RH Group" />
     </div>
-  </section>
-
-  <!-- TESTIMONIALS -->
-  <section class="section section--grey">
-    <div class="container">
-      <div class="section-head center reveal">
-        <span class="eyebrow">Témoignages</span>
-        <h2>Ce que nos clients disent de nous</h2>
-      </div>
-      <div class="grid grid-2">
-        <figure class="quote reveal">
-          <div class="mark">&ldquo;</div>
-          <p>Le processus de la paie est devenu simple, rapide et fiable. Ce qui nous prenait plusieurs jours se traite désormais en quelques heures, sans erreurs ni stress en fin de mois.</p>
-          <figcaption class="who"><span class="avatar">OP</span><span><b>Directeur Général</b><span>Omega Phi RH Group</span></span></figcaption>
-        </figure>
-        <figure class="quote reveal">
-          <div class="mark">&ldquo;</div>
-          <p>Inzovu a su comprendre nos contraintes de gestion de projet et livrer une solution qui a transformé notre suivi financier au quotidien.</p>
-          <figcaption class="who"><span class="avatar">PD</span><span><b>Spécialiste en Gestion financière</b><span>PDDIVS</span></span></figcaption>
-        </figure>
-        <figure class="quote reveal">
-          <div class="mark">&ldquo;</div>
-          <p>Une équipe à l'écoute, réactive et qui maîtrise les réalités du terrain africain. L'accompagnement a fait toute la différence.</p>
-          <figcaption class="who"><span class="avatar">PA</span><span><b>Chef Comptable</b><span>PAGDS</span></span></figcaption>
-        </figure>
-        <figure class="quote reveal">
-          <div class="mark">&ldquo;</div>
-          <p>La traçabilité de nos opérations s'est nettement améliorée. Un partenaire fiable que nous recommandons sans réserve.</p>
-          <figcaption class="who"><span class="avatar">WU</span><span><b>Coordination</b><span>WURI</span></span></figcaption>
-        </figure>
-      </div>
-    </div>
+    <dl class="ap-facts">
+      <div><dt>3</dt><dd>logiciels métiers : finances de projets, paie &amp; RH, comptabilité</dd></div>
+      <div><dt>4</dt><dd>programmes financés par des bailleurs équipés</dd></div>
+      <div><dt>2</dt><dd>référentiels comptables : SYSCOHADA révisé et SYCEBNL</dd></div>
+      <div><dt>24h</dt><dd>de délai de première réponse, en jours ouvrés</dd></div>
+    </dl>
   </section>
 
   <!-- CTA -->
-  <section class="section section--dark cta-band">
-    <div class="container">
-      <div class="cta-inner reveal">
-        <div>
-          <span class="eyebrow">Travaillez avec nous</span>
-          <h2>Votre prochain projet commence par un échange.</h2>
-          <p style="margin-top:14px;">Présentez-nous vos objectifs. Identifions ensemble le produit ou l’accompagnement adapté.</p>
-        </div>
-        <a href="contact.html" class="btn btn--accent">Contactez-nous
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
-    </div>
-    <div class="marquee" style="margin-top:50px;">
-      <div class="marquee-track">
-        <span>Transformation digitale</span><span>Logiciels sur mesure</span><span>Cloud & DevOps</span><span>Data & BI</span>
-        <span>Transformation digitale</span><span>Logiciels sur mesure</span><span>Cloud & DevOps</span><span>Data & BI</span>
-      </div>
-    </div>
+  <section class="ap-cta">
+    <h2>Votre prochain projet commence par un échange.</h2>
+    <a href="contact.html" class="ap-btn">Nous contacter</a>
   </section>
+</main>
 
-  <!-- FOOTER -->
+<!-- FOOTER -->
   </main>
 <footer class="site-footer">
     <div class="container">
