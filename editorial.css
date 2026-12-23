@@ -59,20 +59,6 @@ html { overflow-x:clip; }
 @media(max-width:760px) { .nav-menu>li>a { font-size:17px; }.dropdown-menu { background:transparent; }.dropdown-menu a { font-size:14px; } }
 .page-hero.has-video .hero-video { display:none; }
 
-/* ===== Actualités : nuance du blanc au noir, accents Inzovu (or #d7b15a, vert #15201b) ===== */
-.news-band { background:linear-gradient(180deg,#fbfaf7 0%,#f1efe8 42%,#2b332e 58%,#15201b 100%); }
-.news-band .eyebrow { color:#8a671f; }
-.news-band .section-head h2 { color:#18241d; }
-.news-list { list-style:none; margin:0; padding:0; }
-.news-list li { display:grid; grid-template-columns:150px 1fr; gap:24px; padding:20px 0; border-bottom:1px solid #00000014; align-items:baseline; }
-.news-list li:nth-child(1) { color:#202724; }
-.news-list li:nth-child(2) { color:#f2f0ea; border-bottom-color:#ffffff1f; }
-.news-list li:nth-child(3) { color:#e8e6df; border-bottom:none; }
-.news-list time { font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:#d7b15a; font-weight:600; }
-.news-list li:nth-child(1) time { color:#8a671f; }
-.news-list p { margin:0; font-size:15px; line-height:1.65; color:inherit; }
-@media (max-width:760px) { .news-list li { grid-template-columns:1fr; gap:6px; } }
-
 /* ===== Contraste (WCAG AA mesuré) : les gris du fond crème ne valent pas sur fond sombre ===== */
 .section--dark p, .section--dark .section-head p { color:#c9cfc6; }          /* 2,2:1 -> 9,6:1 */
 .footer-brand p, footer p { color:#b9bfb6; }                                 /* 2,5:1 -> 8,5:1 */
@@ -80,8 +66,7 @@ html { overflow-x:clip; }
 .footer-bottom a:hover { color:#d7b15a; }
 .breadcrumb, .breadcrumb a { color:#5f645b; }                                /* 3,9:1 -> 5,8:1 */
 .eyebrow { color:#7a5a16; font-size:11px; }                                  /* 10px/4,5:1 -> 11px/5,5:1 */
-.hero-editorial .eyebrow, .section--dark .eyebrow, .news-list time { color:#d7b15a; }
-.news-list li:nth-child(1) time, .news-band .eyebrow { color:#7a5a16; }
+.hero-editorial .eyebrow, .section--dark .eyebrow { color:#d7b15a; }
 .sub { color:#5f645b; }                                                      /* 4,4:1 -> 5,8:1 */
 .marquee-track span { color:#9aa39c; }                                      /* bandeau sur fond sombre : 2,2:1 -> 6,3:1 */
 .solution-panel-head .eyebrow { color:#7a5a16; }                             /* 1,8:1 -> 5,5:1 */
