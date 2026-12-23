@@ -301,24 +301,7 @@
     "Besoin sur mesure ?": "A bespoke requirement?",
     "Nous développons aussi des solutions dédiées": "We also develop dedicated solutions",
     "Aucun de nos produits ne correspond exactement à votre besoin ? Parlons-en.": "If none of our products is an exact fit for your needs, let's discuss it.",
-    "Voir nos services": "See our services",
-  "Inzovu Africa · Abidjan": "Inzovu Africa · Abidjan",
-  "Des outils à leur mesure.": "Tools built to fit.",
-  "Finance de projets, paie, comptabilité ou application sur mesure.": "Project finance, payroll, accounting or a custom-built application.",
-  "Découvrir les produits": "Explore the products",
-  "Le cycle financier de vos projets, du budget au décaissement.": "Your projects’ financial cycle, from budget to disbursement.",
-  "Budget, ordres de paiement, marchés, missions : une traçabilité complète, conçue pour les programmes financés par des bailleurs.": "Budget, payment orders, procurement, missions: end-to-end traceability, built for donor-funded programmes.",
-  "La paie et les ressources humaines, sans ressaisie.": "Payroll and HR, without re-entry.",
-  "Bulletins, déclarations sociales et fiscales, carrières et congés, dans une plateforme unique et conforme.": "Payslips, social and tax filings, careers and leave, in one compliant platform.",
-  "Une comptabilité qui va jusqu’à la liasse fiscale.": "Accounting that goes all the way to the tax return.",
-  "SYSCOHADA révisé et SYCEBNL, lettrage automatique, rapprochement bancaire, et la DSF Côte d’Ivoire prête à déposer.": "Revised SYSCOHADA and SYCEBNL, automatic matching, bank reconciliation, and the Côte d’Ivoire DSF ready to file.",
-  "Sur mesure": "Custom-built",
-  "Quand aucun logiciel ne correspond, nous construisons le vôtre.": "When no software fits, we build yours.",
-  "Applications web et mobiles, intégration de vos ERP et du Mobile Money, cloud, data. Un atelier de cadrage, puis un chiffrage juste.": "Web and mobile applications, ERP and Mobile Money integration, cloud, data. A scoping workshop, then a fair quote.",
-  "logiciels métiers : finances de projets, paie & RH, comptabilité": "business applications: project finance, payroll & HR, accounting",
-  "programmes financés par des bailleurs équipés": "donor-funded programmes equipped",
-  "référentiels comptables : SYSCOHADA révisé et SYCEBNL": "accounting standards: revised SYSCOHADA and SYCEBNL",
-  "de délai de première réponse, en jours ouvrés": "first-response time, on working days"
+    "Voir nos services": "See our services"
   };
 
   Object.assign(M, {
