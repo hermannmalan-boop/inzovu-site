@@ -55,8 +55,54 @@ Proximité & réactivité (même langue, même fuseau, même contexte), coût to
 - Termine, quand c'est pertinent, en proposant une démo ou la page Contact.`;
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    const res = await handle(request, env, url);
+    return withSecurityHeaders(res);
+  }
+};
+
+// ---------------------------------------------------------------------------
+// En-têtes de sécurité (CSP, HSTS, anti-clickjacking) sur toutes les réponses.
+// CSP : scripts/styles/polices/images du site uniquement (polices auto-hébergées),
+// 'unsafe-inline' pour les quelques style="" des pages, aucun script tiers.
+// ---------------------------------------------------------------------------
+const SECURITY_HEADERS = {
+  "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://wa.me",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+  "X-Content-Type-Options": "nosniff",
+  "X-Frame-Options": "DENY",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+};
+function withSecurityHeaders(res) {
+  const h = new Headers(res.headers);
+  for (const [k, v] of Object.entries(SECURITY_HEADERS)) h.set(k, v);
+  return new Response(res.body, { status: res.status, statusText: res.statusText, headers: h });
+}
+
+// ---------------------------------------------------------------------------
+// Limitation de débit par IP, en mémoire de l'isolat (sans KV ni tiers).
+// shortcut: le compteur est par isolat Cloudflare, donc approximatif ; passer
+// au binding Rate Limiting natif de Workers si l'abus persiste.
+// ---------------------------------------------------------------------------
+const RATE = new Map();
+function rateLimited(request, key, max, windowMs) {
+  const ip = request.headers.get("CF-Connecting-IP") || "?";
+  const k = key + ":" + ip, now = Date.now();
+  const e = RATE.get(k);
+  if (!e || now > e.reset) { RATE.set(k, { n: 1, reset: now + windowMs }); return false; }
+  e.n += 1;
+  return e.n > max;
+}
+// Les API ne répondent qu'aux appels venant du site lui-même (anti-abus, anti-CSRF).
+function sameOrigin(request, url) {
+  const o = request.headers.get("Origin") || "";
+  const r = request.headers.get("Referer") || "";
+  return o === url.origin || r.startsWith(url.origin + "/");
+}
+
+async function handle(request, env, url) {
 
     // ---------------------------------------------------------------------
     // /api/contact : formulaire de contact -> e-mail via Cloudflare Email
@@ -68,6 +114,8 @@ export default {
       if (request.method !== "POST") {
         return new Response("Method Not Allowed", { status: 405 });
       }
+      if (!sameOrigin(request, url)) return new Response("Forbidden", { status: 403 });
+      if (rateLimited(request, "contact", 5, 10 * 60 * 1000)) return new Response("Too Many Requests", { status: 429, headers: { "Retry-After": "600" } });
       const json = (obj, status) => Response.json(obj, { status: status || 200, headers: { "Cache-Control": "no-store" } });
       try {
         // 1) Lecture des champs (FormData ou JSON)
@@ -154,6 +202,8 @@ export default {
       if (request.method !== "POST") {
         return new Response("Method Not Allowed", { status: 405 });
       }
+      if (!sameOrigin(request, url)) return new Response("Forbidden", { status: 403 });
+      if (rateLimited(request, "chat", 30, 10 * 60 * 1000)) return Response.json({ reply: "Trop de messages en peu de temps. Réessayez dans quelques minutes ou écrivez-nous à servicecommercial@inzovuafrica.com." }, { status: 429 });
       try {
         const body = await request.json();
         const history = Array.isArray(body.messages) ? body.messages.slice(-10) : [];
@@ -189,5 +239,4 @@ export default {
 
     // Tout le reste : fichiers statiques du site
     return env.ASSETS.fetch(request);
-  }
-};
+}
