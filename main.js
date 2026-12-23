@@ -75,6 +75,22 @@
     revealEls.forEach(function (el) { el.classList.add("in"); });
   }
 
+
+  /* Vœux de fin d'année : affichés du 15 décembre au 6 janvier, fermables, puis retirés d'eux-mêmes */
+  (function () {
+    var g = document.getElementById("greet"); if (!g) return;
+    var now = new Date(), m = now.getMonth(), d = now.getDate();
+    var inSeason = (m === 11 && d >= 15) || (m === 0 && d <= 6);
+    var closed = false; try { closed = sessionStorage.getItem("greet_closed") === "1"; } catch (e) {}
+    if (!inSeason || closed) return;
+    g.hidden = false; document.documentElement.classList.add("season");
+    var note = document.querySelector(".hero-note[data-greet]");
+    if (note) { note.innerHTML = '<span aria-hidden="true">✦</span> ' + note.getAttribute("data-greet"); }
+    g.querySelector(".greet-close").addEventListener("click", function () {
+      g.hidden = true; try { sessionStorage.setItem("greet_closed", "1"); } catch (e) {}
+    });
+  })();
+
   /* Animated counters — valeur finale garantie même si l'animation saccade */
   function animate(el) {
     if (el.dataset.done) return;

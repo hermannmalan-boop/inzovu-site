@@ -58,7 +58,16 @@
     </div>
   </header>
 
-  <!-- HERO -->
+  <!-- VŒUX DE FIN D'ANNÉE (affiché jusqu'au 6 janvier) -->
+  <div class="greet" id="greet" hidden>
+    <div class="container greet-inner">
+      <span class="greet-star" aria-hidden="true">✦</span>
+      <p>Toute l’équipe d’Inzovu vous souhaite de belles fêtes et une année 2027 pleine de réussites.</p>
+      <button type="button" class="greet-close" aria-label="Fermer le message">×</button>
+    </div>
+  </div>
+
+<!-- HERO -->
 <main id="contenu">
 <section class="hero hero-editorial">
   <video class="hero-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="logo-inzovu-dark.png"><source src="hero.mp4" type="video/mp4" /></video>
@@ -68,7 +77,7 @@
       <h1>Vos métiers.<br><span class="accent">Des outils</span><br>à leur mesure.</h1>
       <p>Finance, paie, comptabilité ou sur mesure : des outils clairs, utiles au quotidien.</p>
       <div class="btn-row"><a href="contact.html" class="btn btn--accent">Parlons de votre besoin <span aria-hidden="true">↗</span></a><a href="produits.html" class="btn btn--ghost">Explorer nos solutions</a></div>
-      <div class="hero-note"><span aria-hidden="true">●</span> Une équipe à Abidjan. Un accompagnement du cadrage au support.</div>
+      <div class="hero-note" data-greet="Nos bureaux restent ouverts pendant les fêtes : réponse sous 24 h ouvrées."><span aria-hidden="true">●</span> Une équipe à Abidjan. Un accompagnement du cadrage au support.</div>
     </div>
     <aside class="solution-panel" aria-label="Nos solutions">
       <div class="solution-panel-head"><span class="eyebrow">Votre point de départ</span><p>Quel processus souhaitez-vous simplifier ?</p></div>

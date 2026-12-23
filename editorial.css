@@ -70,3 +70,19 @@ html { overflow-x:clip; }
 .sub { color:#5f645b; }                                                      /* 4,4:1 -> 5,8:1 */
 .marquee-track span { color:#9aa39c; }                                      /* bandeau sur fond sombre : 2,2:1 -> 6,3:1 */
 .solution-panel-head .eyebrow { color:#7a5a16; }                             /* 1,8:1 -> 5,5:1 */
+
+/* ===== Touche de fin d'année (classe .season posée par main.js du 15/12 au 06/01) ===== */
+.greet { position:fixed; top:0; left:0; right:0; z-index:1001; background:#15201b; color:#f5f1e7; font-size:14px; }
+.greet-inner { display:flex; align-items:center; justify-content:center; gap:12px; padding:10px 24px; }
+.greet p { margin:0; }
+.greet-star { color:#d7b15a; font-size:15px; }
+.greet-close { background:none; border:0; color:#d7b15a; font-size:22px; line-height:1; cursor:pointer; padding:0 4px; margin-left:8px; }
+.greet-close:hover { color:#fff; }
+.season .site-header { top:38px; }
+.season .hero-editorial { padding-top:178px; }
+.season .hero-editorial .hero-note > span { color:#d7b15a; font-size:13px; }
+.season .hero-editorial h1 span, .season .btn--accent { box-shadow:0 0 0 0 #d7b15a; }
+.season .btn--accent { background:linear-gradient(135deg,#d7b15a,#e7c775); }
+@media (max-width:760px) { .greet { font-size:13px; } .greet-inner { padding:9px 16px; } .season .site-header { top:52px; } .season .hero-editorial { padding-top:168px; } }
+@media (prefers-reduced-motion:no-preference) { .greet-star { animation:twinkle 2.4s ease-in-out infinite; } }
+@keyframes twinkle { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:.45; transform:scale(.85); } }
